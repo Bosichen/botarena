@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.jpg binary
+/dossier.json -text linguist-generated
+/vendor/*.ts -text linguist-vendored
+/game/index.html -text
