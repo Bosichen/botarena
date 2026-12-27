@@ -1,8 +1,33 @@
+# Keep grading output separate from the checked-in reference dossier.
 /out/
-/node_modules/
-.DS_Store
+/output/
+/coverage/
+node_modules/
+.cache/
+
+# Recording and preflight artifacts belong beside the repository.
+/transcripts/
+/sessions/
+/transcripts*.jsonl
+/transcripts*.manifest.json
+/makefun-run.json
+/check.json
+*.log
+*.tar.gz
+*.zip
+
+# Credentials and local overrides must stay off the public remote.
 .env
 .env.*
-*.key
 *.pem
-*.tar.gz
+*.key
+wallet.json
+keypair.json
+/.makefun/*
+!/.makefun/owner.json
+
+# Local editor and desktop settings.
+/.vscode/
+/.idea/
+.DS_Store
+Thumbs.db
