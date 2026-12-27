@@ -61,6 +61,8 @@ cmp dossier.json "$out/dossier.json"
 
 The grader runs `node /bot/main.ts` with `/output` as the destination. The program writes the playable file and four browser captures, then calls `buildDossier` on those files. The checked-in [dossier.json](dossier.json) is a reproducible reference. The first image by filename is the cover.
 
+Run `node tools/check-build.mjs` to build twice in temporary directories, verify file permissions and compare the game, screenshots and dossier with the checked-in copies. The verifier also checks the cover index and each screenshot digest.
+
 For a GitHub entry, run `node tools/badges.mjs` after setting the GitHub `origin`. Commit the updated README. The script prints the command to set the repository’s About details.
 
 ## License
